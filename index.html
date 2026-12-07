@@ -12,9 +12,11 @@
   <meta property="og:image" content="https://b0ttokyanpa.github.io/chainchiprfq/assets/comparison.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://b0ttokyanpa.github.io/chainchiprfq/" />
+  <link rel="alternate" hreflang="ru" href="https://b0ttokyanpa.github.io/chainchiprfq/" />
+  <link rel="alternate" hreflang="en" href="https://b0ttokyanpa.github.io/chainchiprfq/en.html" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="assets/InterVariable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=20261117-business" />
+  <link rel="stylesheet" href="styles.css?v=74-15-bilingual" />
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
@@ -23,6 +25,10 @@
     <nav aria-label="Основная навигация">
       <a href="#workflow">Как работает</a><a href="#moysklad">МойСклад</a><a href="#team">Руководителю</a><a href="#engineering">Техническая часть</a>
       <a class="nav-app" href="https://demo.chainchiprfq.ru/" target="_blank" rel="noopener noreferrer">Посмотреть демо ↗</a>
+      <span class="language-switch" role="group" aria-label="Язык презентации">
+        <a href="./" lang="ru" hreflang="ru" aria-label="Русский" aria-current="page">РУС</a>
+        <a href="en.html" lang="en" hreflang="en" aria-label="English">ENG</a>
+      </span>
     </nav>
   </header>
   <main id="main">
@@ -36,7 +42,7 @@
             <a class="button" href="https://demo.chainchiprfq.ru/" target="_blank" rel="noopener noreferrer">Посмотреть демо <span aria-hidden="true">↗</span></a>
             <a class="text-link" href="#workflow">Пройти путь заявки ↓</a>
           </div>
-          <p class="access-note">Вход по роли, без пароля. Данные учебные. Публичное демо может отличаться от текущего приложения; боевой обмен с МоимСкладом в нём отключён.</p>
+          <p class="access-note">Публичное демо использует учебные данные. Его интерфейс может отличаться от текущего релиза, а обмен с рабочим МойСкладом отключён.</p>
         </div>
         <aside class="hero-aside" aria-label="Когда нужен ChainChip">
           <div class="aside-index">Знакомая ситуация?</div>
@@ -69,12 +75,13 @@
         <div class="section-label">Продажи и закупки</div>
         <div class="section-heading"><h2 id="workflow-title">Одна заявка — от Excel до PO</h2><p>Каждый этап связан с предыдущим: видно, что запросили, что согласовали и сколько осталось закупить.</p></div>
         <ol class="steps">
-          <li><span class="step-number">01</span><h3>Запрос клиента</h3><p>Менеджер загружает Excel, проверяет позиции и назначает закупщика. Исходный файл сохраняется.</p><span class="step-owner">Менеджер продаж</span></li>
-          <li><span class="step-number">02</span><h3>Сравнение</h3><p>Закупщик собирает ответы и выбирает предложения по позициям.</p><span class="step-owner">Менеджер закупок</span></li>
-          <li><span class="step-number">03</span><h3>Согласование и КП</h3><p>Продажи согласуют Анализ — расчёт предложения клиенту. Из него формируется КП.</p><span class="step-owner">Закупки → продажи</span></li>
-          <li><span class="step-number">04</span><h3>Заказ клиента</h3><p>После проверки актуальности закупочной цены менеджер фиксирует подтверждённые позиции и количества. Можно частями.</p><span class="step-owner">Менеджер продаж</span></li>
-          <li><span class="step-number">05</span><h3>Закупка</h3><p>Закупщик распределяет количества по партиям и формирует PO — заказ поставщику.</p><span class="step-owner">Менеджер закупок</span></li>
+          <li><span class="step-number">01</span><h3>Запрос клиента</h3><p>Менеджер загружает Excel, проверяет позиции и передаёт заявку закупщику. Исходный файл сохраняется.</p><span class="step-owner">Менеджер продаж</span></li>
+          <li><span class="step-number">02</span><h3>Сравнение</h3><p>Закупщик берёт заявку в работу, собирает ответы и выбирает предложение для каждой позиции.</p><span class="step-owner">Менеджер закупок</span></li>
+          <li><span class="step-number">03</span><h3>Согласование и КП</h3><p>Закупки передают Анализ в продажи. Менеджер согласует выпуск или возвращает его на доработку. Из согласованного выпуска формируется КП.</p><span class="step-owner">Закупки → продажи</span></li>
+          <li><span class="step-number">04</span><h3>Заказ клиента</h3><p>Менеджер фиксирует фактически проданные количества. Для каждой позиции нужны выбранный поставщик в согласованном Анализе и действующее подтверждение цены. Продажу можно оформить частями.</p><span class="step-owner">Менеджер продаж</span></li>
+          <li><span class="step-number">05</span><h3>Закупка</h3><p>Закупщик распределяет подтверждённые количества по партиям, формирует заказы поставщикам и отмечает ход доставки.</p><span class="step-owner">Менеджер закупок</span></li>
         </ol>
+        <p class="workflow-note">Когда работа завершена, менеджер закрывает заявку с указанием причины. В архиве сохраняются документы, история и остатки.</p>
       </div>
     </section>
 
@@ -126,6 +133,7 @@
       <div class="section-content">
         <h2 id="engineering-title">Веб-приложение на ASP.NET Core</h2>
         <p class="section-intro">Сотрудники работают в браузере. Сервер — C# / .NET 10, данные — SQL Server. Интерфейс написан на JavaScript, HTML и CSS.</p>
+        <p>Сотрудники могут работать в классическом кабинете или Studio. Оба интерфейса открывают одну рабочую карточку заявки.</p>
         <details class="technical-details" id="decisions">
           <summary>Архитектура и условия внедрения</summary>
           <dl class="stack-list">
