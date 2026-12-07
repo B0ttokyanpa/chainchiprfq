@@ -1,6 +1,6 @@
 # ChainChip
 
-[Презентация](https://b0ttokyanpa.github.io/chainchiprfq/?v=20261117-business) · [Демонстрация](https://demo.chainchiprfq.ru/)
+[Презентация на русском](https://b0ttokyanpa.github.io/chainchiprfq/) · [English presentation](https://b0ttokyanpa.github.io/chainchiprfq/en.html) · [Демонстрация](https://demo.chainchiprfq.ru/)
 
 ChainChip — внутренняя система работы с запросами на электронные компоненты. Связывает исходный Excel клиента, предложения поставщиков, согласование Анализа, КП, подтверждённые количества и закупочные партии.
 
@@ -26,7 +26,7 @@ ChainChip — внутренняя система работы с запроса
 
 Статический HTML/CSS, локальный шрифт и изображения. JavaScript, аналитики и сторонних виджетов нет. Локальный просмотр: `python3 -m http.server 18666 --bind 127.0.0.1`.
 
-- `index.html` — содержание;
+- `index.html` и `en.html` — русская и английская версии презентации;
 - `styles.css` — оформление;
 - `assets/` — иллюстрации и шрифт;
 - `VALIDATION-BUSINESS.md` — проверка содержания и страницы.
